@@ -1,0 +1,27 @@
+name: php-buildpack
+version: 5.1.7
+commit_hash: ba58fbc
+uncommitted_changes: false
+jobs:
+- name: php-buildpack
+  version: 2b4ed6e890014341379c2ac6b00e3bc6a073f0f9350a471f793b35f5d440f943
+  fingerprint: 2b4ed6e890014341379c2ac6b00e3bc6a073f0f9350a471f793b35f5d440f943
+  sha1: sha256:e122f51fd5b5cd409a25cb3c7275c0052ad05fcb3555ba56add198cd1f006b69
+  packages:
+  - php-buildpack-cflinuxfs5
+  - php-buildpack-cflinuxfs4
+packages:
+- name: php-buildpack-cflinuxfs4
+  version: 8594fce67b1374dcd343670f4076a6e707c8d77bbecc4756af33a2abc98ae9f8
+  fingerprint: 8594fce67b1374dcd343670f4076a6e707c8d77bbecc4756af33a2abc98ae9f8
+  sha1: sha256:ee0eb1f159cec99394b62e57d6556c1949c4ebd51760b9e90e0363116fa51d57
+  dependencies: []
+- name: php-buildpack-cflinuxfs5
+  version: b316ca326db6bf42055052bc207db4e4cb98208f891a7d07c4b788dcb5aea006
+  fingerprint: b316ca326db6bf42055052bc207db4e4cb98208f891a7d07c4b788dcb5aea006
+  sha1: sha256:2622d52079bd663a5a7b3b5cf9c7d72e32ff5491049d4bf170527437a32ba445
+  dependencies: []
+license:
+  version: c8c627d579583321ff263581b6202a6ac73a5017e17a09df2d3081abe9da1ce4
+  fingerprint: c8c627d579583321ff263581b6202a6ac73a5017e17a09df2d3081abe9da1ce4
+  sha1: sha256:3ab1a1a94e2caf4a1a03d050d33a162cc3164ecee5adcdcaa0f754fbd24a84be
