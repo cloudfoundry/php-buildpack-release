@@ -1,8 +1,8 @@
-php-buildpack/php_buildpack-cflinuxfs4-v5.1.7.zip:
-  size: 7185901
-  object_id: 68c76b53-c8ff-46af-6f34-c044be96ca3d
-  sha: sha256:504ad111799f295c3ad209caaf4cc9bfda6b65703386defa788ba9fc3c7a9e87
-php-buildpack/php_buildpack-cflinuxfs5-v5.1.7.zip:
-  size: 7185756
-  object_id: 8185ca43-9f4e-463f-5965-adf610f09436
-  sha: sha256:f5a06a154556266babf995ec7227a82e550fcc417aa5a0c948988c01ce0710f4
+php-buildpack/php_buildpack-cflinuxfs4-v5.1.8.zip:
+  size: 7189529
+  object_id: 4e4d8c71-a031-47ad-7153-ee4e79ff3fc5
+  sha: sha256:1e90314b2abf0bc776737748869f40904b172df52bcf8a2553a594aacbf75089
+php-buildpack/php_buildpack-cflinuxfs5-v5.1.8.zip:
+  size: 7189374
+  object_id: 1a6f8d18-ca7e-49fa-7a8f-61de5333e995
+  sha: sha256:d4e636a4eba7fc4875aab381a71d851ce23759239c6205e5bba9849fd86ca468
